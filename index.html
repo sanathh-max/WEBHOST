@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bulb On Off</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            margin-top: 50px;
+        }
+        img {
+            width: 200px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Bulb ON / OFF</h2>
+
+    <!-- Bulb Image -->
+    <img id="bulb" src="https://www.w3schools.com/js/pic_bulboff.gif">
+
+    <br><br>
+
+    <!-- Buttons -->
+    <button onclick="bulbOn()">ON</button>
+    <button onclick="bulbOff()">OFF</button>
+
+    <script>
+        function bulbOn() {
+            document.getElementById("bulb").src = "https://www.w3schools.com/js/pic_bulbon.gif";
+        }
+
+        function bulbOff() {
+            document.getElementById("bulb").src = "https://www.w3schools.com/js/pic_bulboff.gif";
+        }
+    </script>
+
+</body>
+</html>
+
